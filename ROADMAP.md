@@ -104,10 +104,10 @@ This repo delivers Tier 1: a static-export marketing site template powered by a 
   - Local CMS setup guide — content modeling, adding types, media management
   - Component catalog with usage examples
 - AI Workflows:
-  - `AGENTS.md` — agent instructions reflecting current architecture
-  - `.agents/skills/` — project skills calibrated for Tier 1 capabilities
-  - Feature delivery workflow documented end-to-end: grill-with-docs → to-prd → to-issues → do-issue → review-feature → sign-off
-  - Context files (`CONTEXT.md`, `docs/adr/`) kept current
+  - `AGENTS.md` — agent instructions reflecting final V1 architecture
+  - `.agents/skills/` — project skills calibrated for V1 capabilities
+  - Feature delivery workflow documented end-to-end: milestone-to-briefs → grill-with-docs → to-prd → to-issues → do-issue → review-feature → sign-off
+  - Context files (`CONTEXT.md`, `docs/adr/`) updated to reflect V1 decisions
   - Workflow test: an AI agent can pick up a fresh issue and deliver it without human clarification
 
 **Done when:**
